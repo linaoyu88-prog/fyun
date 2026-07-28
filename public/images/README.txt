@@ -1,0 +1,1 @@
+请替换为真实图片资源：logo.png hero-bg.jpg hero-person.png team/*.jpg news/*.jpg

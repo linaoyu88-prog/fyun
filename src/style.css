@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+ margin:0;
+ background:#070808;
+ color:#fff;
+ font-family:"Microsoft YaHei",sans-serif;
+}
+
+*{
+ box-sizing:border-box;
+}
